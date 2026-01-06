@@ -1,0 +1,28 @@
+John Doe
+123 Tech Street, Silicon Valley, CA
+john.doe@example.com
+
+PROFESSIONAL SUMMARY
+Highly motivated Senior Software Engineer with 6+ years of experience building scalable web applications. 
+Passionate about Open Source, AI, and Cloud Architecture.
+
+TECHNICAL SKILLS
+- Languages: Python, JavaScript, C++
+- Frameworks: Django, Flask, React, Node.js
+- Tools: Docker, Kubernetes, Git, AWS (EC2, Lambda)
+- Data: PostgreSQL, MongoDB, Redis
+
+EXPERIENCE
+Senior Backend Developer | TechCorp Inc.
+2019 - Present
+- Led a team of 5 developers to migrate legacy monoliths to microservices using Python and Docker.
+- Optimized database queries reducing load times by 40%.
+- Implemented CI/CD pipelines using AWS and Jenkins.
+
+Software Developer | StartupXYZ
+2016 - 2019
+- Developed REST APIs using Flask and SQLAlchemy.
+- Collaborated with frontend teams to integrate React components.
+
+EDUCATION
+B.S. Computer Science | University of Tech | 2012-2016
